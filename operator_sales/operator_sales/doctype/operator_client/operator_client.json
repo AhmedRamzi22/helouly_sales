@@ -1,0 +1,211 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:client_name",
+ "creation": "2026-06-16 21:45:54.157265",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "client_name",
+  "client_type",
+  "column_break_dtep",
+  "territory",
+  "account_manager",
+  "sales_person",
+  "tax_section",
+  "commercial_register",
+  "column_break_bvqd",
+  "tax_id",
+  "more_information_section",
+  "market_segment",
+  "industry",
+  "number_of_employee",
+  "column_break_dsdj",
+  "client_details",
+  "contact_and_address_tab",
+  "mobile_no",
+  "email_id",
+  "column_break_mmmz",
+  "primary_address",
+  "client_representative_section",
+  "full_name",
+  "representative_mobile",
+  "column_break_myqj",
+  "representative_email",
+  "designation"
+ ],
+ "fields": [
+  {
+   "fieldname": "client_name",
+   "fieldtype": "Data",
+   "label": "Client Name",
+   "unique": 1
+  },
+  {
+   "fieldname": "client_type",
+   "fieldtype": "Select",
+   "label": "Client Type",
+   "options": "Company\nIndividual"
+  },
+  {
+   "fieldname": "territory",
+   "fieldtype": "Link",
+   "label": "Territory",
+   "options": "Territory"
+  },
+  {
+   "fieldname": "column_break_dtep",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "sales_person.team_leader",
+   "fieldname": "account_manager",
+   "fieldtype": "Link",
+   "label": "Account Manager",
+   "options": "Sales Partner"
+  },
+  {
+   "fieldname": "sales_person",
+   "fieldtype": "Link",
+   "label": "Sales Person",
+   "options": "Sales Partner"
+  },
+  {
+   "fieldname": "more_information_section",
+   "fieldtype": "Section Break",
+   "label": "More Information"
+  },
+  {
+   "fieldname": "market_segment",
+   "fieldtype": "Link",
+   "label": "Market Segment",
+   "options": "Market Segment"
+  },
+  {
+   "fieldname": "industry",
+   "fieldtype": "Link",
+   "label": "Industry",
+   "options": "Industry Type"
+  },
+  {
+   "fieldname": "number_of_employee",
+   "fieldtype": "Int",
+   "label": "Number Of Employee"
+  },
+  {
+   "fieldname": "column_break_dsdj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "client_details",
+   "fieldtype": "Text",
+   "label": "Client Details"
+  },
+  {
+   "fieldname": "contact_and_address_tab",
+   "fieldtype": "Tab Break",
+   "label": "Address & Contact"
+  },
+  {
+   "fieldname": "mobile_no",
+   "fieldtype": "Data",
+   "label": "Mobile No"
+  },
+  {
+   "fieldname": "email_id",
+   "fieldtype": "Data",
+   "label": "Email Id"
+  },
+  {
+   "fieldname": "column_break_mmmz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "primary_address",
+   "fieldtype": "Text",
+   "label": "Primary Address"
+  },
+  {
+   "fieldname": "client_representative_section",
+   "fieldtype": "Section Break",
+   "label": "Client Representative"
+  },
+  {
+   "fieldname": "full_name",
+   "fieldtype": "Data",
+   "label": "Full Name"
+  },
+  {
+   "fieldname": "representative_mobile",
+   "fieldtype": "Data",
+   "label": "Representative Mobile"
+  },
+  {
+   "fieldname": "representative_email",
+   "fieldtype": "Data",
+   "label": "Representative Email"
+  },
+  {
+   "fieldname": "designation",
+   "fieldtype": "Data",
+   "label": "Designation"
+  },
+  {
+   "fieldname": "column_break_myqj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "tax_section",
+   "fieldtype": "Section Break",
+   "label": "Tax"
+  },
+  {
+   "fieldname": "commercial_register",
+   "fieldtype": "Data",
+   "label": "Commercial Register"
+  },
+  {
+   "fieldname": "column_break_bvqd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "tax_id",
+   "fieldtype": "Data",
+   "label": "Tax ID"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [
+  {
+   "link_doctype": "Operator Transaction",
+   "link_fieldname": "operator_client"
+  }
+ ],
+ "modified": "2026-06-17 16:39:33.578499",
+ "modified_by": "Administrator",
+ "module": "Operator Sales",
+ "name": "Operator Client",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "search_fields": "commercial_register,tax_id",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,240 @@
+{
+ "charts": [
+  {
+   "chart_name": "Monthly Sales Trend",
+   "label": "Monthly Sales Trend"
+  },
+  {
+   "chart_name": "Sales by Operator",
+   "label": "Sales by Operator"
+  },
+  {
+   "chart_name": "Sales by Product Type",
+   "label": "Sales by Product Type"
+  },
+  {
+   "chart_name": "Sales by Package",
+   "label": "Sales by Package"
+  }
+ ],
+ "content": "[{\"id\":\"os_banner\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"Operator Sales Banner\",\"col\":12}},{\"id\":\"hdr_kpi\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Key Metrics</span>\",\"col\":12}},{\"id\":\"nc_amount\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Total Sales Amount\",\"col\":3}},{\"id\":\"nc_qty\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Total Qty\",\"col\":3}},{\"id\":\"nc_count\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Transaction Count\",\"col\":3}},{\"id\":\"nc_clients\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Active Clients\",\"col\":3}},{\"id\":\"hdr_charts\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Analytics</span>\",\"col\":12}},{\"id\":\"ch_trend\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Monthly Sales Trend\",\"col\":12}},{\"id\":\"ch_operator\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Sales by Operator\",\"col\":6}},{\"id\":\"ch_producttype\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Sales by Product Type\",\"col\":6}},{\"id\":\"ch_package\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Sales by Package\",\"col\":12}},{\"id\":\"hdr_shortcuts\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Shortcuts</span>\",\"col\":12}},{\"id\":\"sc_dashboard\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Sales Dashboard\",\"col\":3}},{\"id\":\"foMEMkBj3c\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Operator Transaction\",\"col\":3}},{\"id\":\"3Dndh4SVLX\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Operator Client\",\"col\":3}},{\"id\":\"U8BZMPqHC2\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Operator\",\"col\":3}},{\"id\":\"YLJAPGPbCp\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Operator Product Type\",\"col\":3}},{\"id\":\"gb04l6Or7Q\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Operator Package\",\"col\":3}},{\"id\":\"hdr_reports\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Reports &amp; Masters</span>\",\"col\":12}},{\"id\":\"card_reports\",\"type\":\"card\",\"data\":{\"card_name\":\"Reports\",\"col\":4}},{\"id\":\"card_masters\",\"type\":\"card\",\"data\":{\"card_name\":\"Masters\",\"col\":4}},{\"id\":\"card_txn\",\"type\":\"card\",\"data\":{\"card_name\":\"Transactions\",\"col\":4}}]",
+ "creation": "2026-06-17 18:02:25.544767",
+ "custom_blocks": [
+  {
+   "custom_block_name": "Operator Sales Banner",
+   "label": "Operator Sales Banner"
+  }
+ ],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "color-rank",
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "Operator Sales",
+ "links": [
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Reports",
+   "link_count": 5,
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Sales by Person",
+   "link_count": 0,
+   "link_to": "Sales by Person",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Operator Sales Summary",
+   "link_count": 0,
+   "link_to": "Operator Sales Summary",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Client Sales Summary",
+   "link_count": 0,
+   "link_to": "Client Sales Summary",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Product Type & Package Performance",
+   "link_count": 0,
+   "link_to": "Product Type Package Performance",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Sales Detail",
+   "link_count": 0,
+   "link_to": "Sales Detail",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Masters",
+   "link_count": 4,
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Operator",
+   "link_count": 0,
+   "link_to": "Operator",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Operator Client",
+   "link_count": 0,
+   "link_to": "Operator Client",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Operator Product Type",
+   "link_count": 0,
+   "link_to": "Operator Product Type",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Operator Package",
+   "link_count": 0,
+   "link_to": "Operator Package",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Transactions",
+   "link_count": 1,
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Operator Transaction",
+   "link_count": 0,
+   "link_to": "Operator Transaction",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-06-17 18:05:29.571483",
+ "modified_by": "Administrator",
+ "module": "Operator Sales",
+ "name": "Operator Sales",
+ "number_cards": [
+  {
+   "label": "Total Sales Amount",
+   "number_card_name": "Total Sales Amount"
+  },
+  {
+   "label": "Total Qty",
+   "number_card_name": "Total Qty"
+  },
+  {
+   "label": "Transaction Count",
+   "number_card_name": "Transaction Count"
+  },
+  {
+   "label": "Active Clients",
+   "number_card_name": "Active Clients"
+  }
+ ],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 1.0,
+ "shortcuts": [
+  {
+   "color": "Blue",
+   "label": "Sales Dashboard",
+   "link_to": "Operator Sales Dashboard",
+   "type": "Dashboard"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Operator Package",
+   "link_to": "Operator Package",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Operator Product Type",
+   "link_to": "Operator Product Type",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Operator",
+   "link_to": "Operator",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Operator Client",
+   "link_to": "Operator Client",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Operator Transaction",
+   "link_to": "Operator Transaction",
+   "stats_filter": "[]",
+   "type": "DocType"
+  }
+ ],
+ "title": "Operator Sales"
+}
