@@ -247,3 +247,14 @@ app_license = "mit"
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
 
+# Fixtures
+# --------
+# Records exported with the app (the workspace banner is a Custom HTML Block, which
+# is not auto-synced from module files, so we ship it as a fixture).
+fixtures = [
+	{
+		"dt": "Custom HTML Block",
+		"filters": [["name", "in", ["Operator Sales Banner"]]],
+	},
+]
+
